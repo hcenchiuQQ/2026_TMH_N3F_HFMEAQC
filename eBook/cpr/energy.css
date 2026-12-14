@@ -1,0 +1,8 @@
+/* Opaque covers include the printed frames, not only the coloured fill.
+   The success artwork also contains a second comparison bar below the first. */
+#liveHpCover{position:absolute;left:42.4%;top:83.8%;width:26.4%;height:5.2%;background:#04170f;border-radius:.25cqw;z-index:1;pointer-events:none}
+#liveHp{left:4%;top:16%;width:92%;height:67%;border:1px solid #a9f000;background:#122c14;border-radius:.2cqw;transform:skew(-18deg);overflow:hidden;box-shadow:none}
+#resultHpCover{position:absolute;left:29.6%;top:82%;width:41%;height:8.7%;background:#04170f;border-radius:.25cqw;z-index:1;pointer-events:none}
+#resultBar{left:3%;top:12%;width:94%;height:39%;border:1px solid #bcf857;border-radius:.25cqw;background:#102516;transform:skew(-17deg);overflow:hidden}
+#result.error #resultHpCover{left:29.6%;top:81%;width:42.4%;height:7.3%;background:#1d0808}
+#result.error #resultBar{left:3%;top:15%;width:94%;height:58%;border-color:#ff7760;background:#25110d}
