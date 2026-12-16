@@ -8,3 +8,5 @@ export const roleById=id=>ROLES.find(r=>r.id===id)||null;
 export const roleForPage=n=>ROLES.find(r=>r.page===n)||null;
 export function cycleRole(id,step){const i=ROLES.findIndex(r=>r.id===id);return ROLES[((i<0?(step>0?-1:0):i)+step+ROLES.length)%ROLES.length]}
 export function swipeRole(id,dx,dy){return Math.abs(dx)>=55&&Math.abs(dx)>Math.abs(dy)*1.5?cycleRole(id,dx<0?1:-1):null}
+
+export function roleActivation(selected,id){const role=roleById(id);return role?{action:selected===id?'confirm':'select',role}:null}
